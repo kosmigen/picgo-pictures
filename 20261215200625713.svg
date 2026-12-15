@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="393" viewBox="0 0 640 393" role="img" aria-labelledby="title desc">
+<title id="title">上游排队与下游流量下降</title>
+<desc id="desc">B 和 C 之间发生事故，A 在更远的上游。示例中 8 点 05 分队尾经过 B，但还没有到 A，8 点 30 分到达 A。车辆数量和位置均为示意。</desc>
+
+<rect width="640" height="393" rx="15" fill="#f7f9fc"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linejoin="round">
+<text x="23" y="37" font-size="23" fill="#182f45" font-weight="700" text-anchor="start">排队示意</text>
+<path d="M428 30H608" stroke="#1956a7" fill="none" stroke-width="3" />
+<path transform="translate(608 30) rotate(0)" d="M2 0L-11 -7 -9 0 -11 7Z" fill="#1956a7"/>
+<text x="328" y="37" font-size="20" fill="#1956a7" font-weight="600" text-anchor="start">行车方向</text>
+<circle cx="162" cy="91" r="22" fill="white"/>
+<circle cx="162" cy="91" r="19" fill="#1956a7"/>
+<text x="162" y="98" font-size="21" fill="white" font-weight="700" text-anchor="middle">A</text>
+<line x1="162" y1="116" x2="162" y2="324" stroke="#a5bacf" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="356" cy="91" r="22" fill="white"/>
+<circle cx="356" cy="91" r="19" fill="#1956a7"/>
+<text x="356" y="98" font-size="21" fill="white" font-weight="700" text-anchor="middle">B</text>
+<line x1="356" y1="116" x2="356" y2="324" stroke="#a5bacf" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="548" cy="91" r="22" fill="white"/>
+<circle cx="548" cy="91" r="19" fill="#1956a7"/>
+<text x="548" y="98" font-size="21" fill="white" font-weight="700" text-anchor="middle">C</text>
+<line x1="548" y1="116" x2="548" y2="324" stroke="#a5bacf" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="432" y="98" font-size="19" fill="#af411a" font-weight="700" text-anchor="middle">事故</text>
+<line x1="432" y1="108" x2="432" y2="317" stroke="#af411a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="22" y="148" font-size="20" fill="#182f45" font-weight="600" text-anchor="start">08:00</text>
+<rect x="106" y="125" width="505" height="32" rx="3" fill="#e1e9f0"/>
+<rect x="124" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="137" y="137" width="4" height="8" rx="1" fill="white"/>
+<rect x="199" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="212" y="137" width="4" height="8" rx="1" fill="white"/>
+<rect x="275" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="288" y="137" width="4" height="8" rx="1" fill="white"/>
+<rect x="343" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="356" y="137" width="4" height="8" rx="1" fill="white"/>
+<rect x="384" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="397" y="137" width="4" height="8" rx="1" fill="white"/>
+<rect x="463" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="476" y="137" width="4" height="8" rx="1" fill="white"/>
+<rect x="534" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="547" y="137" width="4" height="8" rx="1" fill="white"/>
+<rect x="578" y="135" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="591" y="137" width="4" height="8" rx="1" fill="white"/>
+<circle cx="432" cy="141" r="12" fill="#af411a"/>
+<line x1="426" y1="135" x2="438" y2="147" stroke="white" stroke-width="3" />
+<line x1="438" y1="135" x2="426" y2="147" stroke="white" stroke-width="3" />
+<text x="22" y="225" font-size="20" fill="#182f45" font-weight="600" text-anchor="start">08:05</text>
+<rect x="106" y="202" width="505" height="32" rx="3" fill="#e1e9f0"/>
+<rect x="401" y="212" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="414" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="375" y="212" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="388" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="349" y="212" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="362" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="323" y="212" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="336" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="124" y="212" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="137" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="194" y="212" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="207" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="269" y="212" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="282" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="494" y="212" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="507" y="214" width="4" height="8" rx="1" fill="white"/>
+<rect x="570" y="212" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="583" y="214" width="4" height="8" rx="1" fill="white"/>
+<circle cx="432" cy="218" r="12" fill="#af411a"/>
+<line x1="426" y1="212" x2="438" y2="224" stroke="white" stroke-width="3" />
+<line x1="438" y1="212" x2="426" y2="224" stroke="white" stroke-width="3" />
+<text x="22" y="302" font-size="20" fill="#182f45" font-weight="600" text-anchor="start">08:30</text>
+<rect x="106" y="279" width="505" height="32" rx="3" fill="#e1e9f0"/>
+<rect x="401" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="414" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="375" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="388" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="349" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="362" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="323" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="336" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="297" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="310" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="271" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="284" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="245" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="258" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="219" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="232" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="193" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="206" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="167" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="180" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="141" y="289" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="154" y="291" width="4" height="8" rx="1" fill="white"/>
+<rect x="552" y="289" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="565" y="291" width="4" height="8" rx="1" fill="white"/>
+<circle cx="432" cy="295" r="12" fill="#af411a"/>
+<line x1="426" y1="289" x2="438" y2="301" stroke="white" stroke-width="3" />
+<line x1="438" y1="289" x2="426" y2="301" stroke="white" stroke-width="3" />
+<path d="M412 335H150" stroke="#af411a" fill="none" stroke-width="3.5" />
+<path transform="translate(150 335) rotate(180)" d="M2 0L-11 -7 -9 0 -11 7Z" fill="#af411a"/>
+<text x="279" y="368" font-size="20" fill="#af411a" font-weight="600" text-anchor="middle">队尾往上游移动</text>
+<rect x="447" y="352" width="22" height="12" rx="3" fill="#1956a7"/>
+<rect x="460" y="354" width="4" height="8" rx="1" fill="white"/>
+<text x="478" y="364" font-size="17" fill="#1956a7" font-weight="600" text-anchor="start">行驶</text>
+<rect x="540" y="352" width="22" height="12" rx="3" fill="#af411a"/>
+<rect x="553" y="354" width="4" height="8" rx="1" fill="white"/>
+<text x="571" y="364" font-size="17" fill="#af411a" font-weight="600" text-anchor="start">排队</text>
+</g>
+</svg>
